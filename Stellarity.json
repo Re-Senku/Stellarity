@@ -1,0 +1,14 @@
+{
+  "id": "Stellarity",
+  "name": "Stellarity",
+  "display_name": "Stellarity",
+  "author": ["SenkuMC"],
+  "description": "Adds anything that makes the game more fun to play",
+  "prefix": "stellarity",
+  "main_file": "main.lua",
+  "priority": 0,
+  "badge_colour": "8E3FD6",
+  "badge_text_colour": "FFFFFF",
+  "version": "1.0.0-Beta",
+  "dependencies": ["Steamodded (>=1.0.0~BETA-0301a)"]
+}
