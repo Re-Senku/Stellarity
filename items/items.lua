@@ -325,7 +325,7 @@ do
             col = 6,
             frames = 16,
             fps = 10,
-            text = { "Scoring cards of the {C:attention}same rank{}", "are retriggered {C:attention}4{} times" },
+            text = { "Scoring cards of the {C:attention}same rank{}", "are retriggered {C:attention}1{} time" },
         },
         {
             id = "siphon_necklace",
@@ -2241,7 +2241,7 @@ do
         end
         local ring = Stellarity.owned_item(RINGS_KEY)
         if ring then
-            return { repetitions = 4, card = ring }
+            return { repetitions = 1, card = ring }
         end
     end)
 
