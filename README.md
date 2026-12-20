@@ -1,6 +1,9 @@
-Stellarity Changelog
 
-[1.0.0-Beta] — Initial Release
+
+<img width="2172" height="724" alt="file_00000000c15882078c266acae3c3645b" src="https://github.com/user-attachments/assets/4316a433-4067-4f6a-9632-363ff35fdf72" />
+
+
+[1.0.0-Beta] — Release
 
 Jokers
 
